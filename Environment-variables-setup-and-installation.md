@@ -9,5 +9,6 @@ Or, you can retrieve the `VAULT_ROLE_ID` and `VAULT_ROLE_ID` by first running `n
 If you can't find them, please ask another developer on the team.
 3. After the `VAULT_ROLE_ID` and `VAULT_SECRET_ID` environment variables have been added to .env, retrieve all other environment variables from the vault:
 `npm run vault:local`
-4. Then fire up your development server using Gatsby
+4. Install packages using `npm ci` or `npm install`
+5. Then fire up your development server using Gatsby
 `npm run dev`
